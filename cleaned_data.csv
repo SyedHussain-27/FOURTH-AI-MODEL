@@ -1,0 +1,23 @@
+,Hours_Studied,Sleep_Hours,Internet_Usage,Gender,Study_Method,Attendance,Final_Score
+0,2,6,3,Male,Self Study,75,55
+1,3,7,2,Female,Coaching,80,60
+2,4,6,4,Male,Self Study,78,62
+3,5,8,3,Female,Group Study,85,70
+4,6,7,5,Male,Self Study,88,72
+5,7,6,6,Female,Coaching,90,75
+6,8,7,4,Male,Group Study,92,80
+7,2,5,7,Female,Self Study,70,50
+8,3,6,6,Male,Self Study,75,55
+9,4,7,5,Female,Group Study,82,65
+10,5,8,4,Male,Self Study,85,68
+11,6,6,5,Female,Coaching,88,72
+12,7,7,6,Male,Self Study,90,76
+13,8,8,3,Female,Group Study,95,85
+14,2,6,7,Male,Self Study,70,52
+15,5,8,4,Female,Group Study,85,68
+16,1,5,8,Male,Self Study,65,45
+17,9,8,2,Female,Coaching,96,88
+18,10,7,1,Male,Self Study,98,92
+19,1,4,9,Female,Group Study,60,40
+20,9,9,2,Male,Self Study,97,90
+21,10,8,1,Female,Coaching,99,94
